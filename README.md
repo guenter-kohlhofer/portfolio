@@ -10,13 +10,13 @@
 
 | Bereich | Beispiele |
 |---|---|
-| **Für Unternehmen** | Lokale KI-Box für Kleinbetriebe, [IT-Anfragen mit Power Automate](https://github.com/guenter-kohlhofer/m365-it-anfragen) (Microsoft-365-Fallstudie, Entwurf), [KI im Betrieb einführen](ki-im-betrieb/) (Richtlinie, Schulung, Rollout), Willhaben-Inserate aus Handyfotos mit [inserat-mcp](https://github.com/guenter-kohlhofer/inserat-mcp), Café-Kassa (mit Demo) |
-| Was ich noch mit KI umsetzen könnte | Sechs Ideen, ausdrücklich noch nicht gebaut, jeweils mit dem Projekt, auf dem sie aufbauen |
+| **KI im Unternehmen** | Lokale KI-Box für Kleinbetriebe, [IT-Anfragen mit Power Automate](https://github.com/guenter-kohlhofer/m365-it-anfragen) (Microsoft-365-Fallstudie, Entwurf), [KI im Betrieb einführen](ki-im-betrieb/) (Richtlinie, Schulung, Rollout), Willhaben-Inserate aus Handyfotos mit [inserat-mcp](https://github.com/guenter-kohlhofer/inserat-mcp), Café-Kassa (mit Demo) |
+| Das setze ich für Ihr Unternehmen um | Sechs Anwendungen auf Anfrage, jeweils mit dem gebauten Projekt, auf dem sie aufbauen |
 | KI-Skills | Homepage-Pipeline auf GitHub Pages, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
 | Social Media | Beitrag mit großer Reichweite, Trading Radar Austria: Design-System, Faktenchecks |
 | Webseiten für Betriebe | Geli's Holzwerkstatt |
-| **Für Privatpersonen** | [Aktien-Kompass](https://github.com/guenter-kohlhofer/Aktien-Kompass) (mit Demo), [AI Trading Workbench](https://github.com/guenter-kohlhofer/ai-trading-workbench) |
+| **Privat und im Alltag** | [Aktien-Kompass](https://github.com/guenter-kohlhofer/Aktien-Kompass) (mit Demo), [AI Trading Workbench](https://github.com/guenter-kohlhofer/ai-trading-workbench) |
 | Ordnung im Alltag | Dateien ordnen und ausmisten, Befunde und Belege digitalisiert (ohne Daten), Fahrtenbuch mit Kostenaufteilung, PC-Lernseite, GLUT1-Kompass (Recherche-Website) |
 | Trading-System im Detail | Tägliche Aufrufkette mit rund 50 Python-Skripten, geplante KI-Aufgaben, Studien mit Gegenproben, drei Skills für den Trading-Alltag |
 | Werdegang & Kontakt | Kurz-Lebenslauf, Werkzeuge, Kontakt per E-Mail |
