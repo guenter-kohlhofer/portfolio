@@ -295,42 +295,21 @@
   </article>
   <article class="gross">
     <div class="bild">
-      <svg viewBox="0 0 460 300" role="img" aria-label="Schema: Im Büro steht ein Mini-PC mit lokalem Sprachmodell. Rechnungen gehen hinein, heraus kommen eine Vorerfassung für die Buchhaltung und Fristen für den Kalender. Ein Mensch gibt frei. Die Daten verlassen das Büro nicht.">
-        <g font-family="Plex,Segoe UI,Arial,sans-serif" font-size="13" fill="#e7eef4">
-          <rect x="14" y="20" width="432" height="214" rx="8" fill="none" stroke="#f2b705" stroke-width="2" stroke-dasharray="7 5"/>
-          <text x="30" y="44" font-weight="600" fill="#f2b705">Im Büro</text>
-          <!-- Rechnung -->
-          <rect x="36" y="82" width="70" height="92" fill="#fff" stroke="#5b7690"/>
-          <path d="M46 98h44M46 110h50M46 122h36M46 150h28" stroke="#13212e" stroke-width="2"/>
-          <text x="71" y="196" text-anchor="middle">Rechnung</text>
-          <path d="M116 128h30m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
-          <!-- Mini-PC -->
-          <rect x="158" y="86" width="132" height="84" rx="6" fill="#1a3045" stroke="#8fc3f2" stroke-width="1.5"/>
-          <text x="224" y="118" text-anchor="middle" font-weight="600">Mini-PC</text>
-          <text x="224" y="138" text-anchor="middle" fill="#a3b3c1">lokales Sprachmodell</text>
-          <circle cx="174" cy="158" r="3.5" fill="#f2b705"/>
-          <path d="M300 112h30m-8-7 8 7-8 7M300 146h30m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
-          <!-- Ausgaben -->
-          <rect x="340" y="92" width="92" height="30" rx="3" fill="#152635" stroke="#5b7690"/>
-          <text x="386" y="112" text-anchor="middle" font-size="12">Vorerfassung</text>
-          <rect x="340" y="132" width="92" height="30" rx="3" fill="#152635" stroke="#5b7690"/>
-          <text x="386" y="152" text-anchor="middle" font-size="12">Fristen</text>
-          <!-- Mensch -->
-          <circle cx="386" cy="190" r="9" fill="none" stroke="#f2b705" stroke-width="2"/>
-          <path d="M370 222c2-12 8-17 16-17s14 5 16 17" fill="none" stroke="#f2b705" stroke-width="2"/>
-          <text x="230" y="270" text-anchor="middle" fill="#a3b3c1">Die Daten verlassen das Haus nicht. Gebucht wird erst nach Freigabe.</text>
-        </g>
-      </svg>
+      <figure style="margin:0">
+        <a href="img/ki-box-freigabe.jpg"><img src="img/ki-box-freigabe.jpg" alt="Freigabe-Seite der KI-Box: rote Ampel, weil Netto plus Steuer 259,16 Euro ergibt, auf der Rechnung aber 268,00 Euro stehen" loading="lazy" width="900" height="1206"></a>
+        <figcaption>Freigabe-Seite mit erfundener Testrechnung: Der Code findet einen Summenfehler von 8,84 €, den die KI nur abgelesen hat.</figcaption>
+      </figure>
     </div>
     <div class="inhalt">
       <h3>Lokale KI-Box für Kleinbetriebe</h3>
-      <p class="art">Produktkonzept mit Machbarkeitsprüfung: lokales Sprachmodell, n8n, Datenschutz</p>
+      <p class="art">Öffentliches Repository: n8n-Workflow in Docker, lokales Sprachmodell, Prüfregeln nach § 11 UStG</p>
       <dl class="karte">
-        <dt>Ausgangslage</dt><dd>Kanzleien und Praxen würden Büroarbeit gern mit KI erledigen, dürfen sensible Daten aber nicht in eine fremde Cloud geben.</dd>
-        <dt>Lösung</dt><dd>Ein Mini-PC im Netzwerk des Betriebs arbeitet mit einem offenen Sprachmodell. Er liest Rechnungen aus, gleicht sie mit dem Angebot ab, übergibt sie als Vorerfassung an die Buchhaltung und trägt Fristen in den Kalender ein. Gebucht wird nie automatisch, der Mensch gibt frei.</dd>
-        <dt>Geprüft</dt><dd>Marktlücke und Preise der Mitbewerber in Graz, Lizenzlage der Automatisierungsplattform n8n, Schnittstelle zur Buchhaltungssoftware, EU-KI-Verordnung und neue Produkthaftung für Software ab Dezember 2026. Risiken offen benannt, mit einem harten Go/No-Go-Test vor jeder Investition.</dd>
+        <dt>Ausgangslage</dt><dd>Kanzleien und Praxen würden Rechnungen gern mit KI erfassen, dürfen sensible Daten aber nicht in eine fremde Cloud geben. Und Sprachmodelle rechnen unzuverlässig.</dd>
+        <dt>Lösung</dt><dd>Eine Rechnung wird in ein Formular hochgeladen. Ein offenes Sprachmodell auf dem eigenen Rechner liest sie aus, fester Code prüft Pflichtangaben, Summen, Steuersatz, UID, IBAN und Dubletten und zeigt eine Ampel. Ein Mensch gibt frei. Dann landet die Rechnung in der Vorerfassung für die Buchhaltung und die Zahlungsfrist im Kalender. Keine Cloud, kein API-Schlüssel.</dd>
+        <dt>Ergebnis</dt><dd class="geprueft">6 von 6 Testfällen richtig eingestuft, darunter Summenfehler, IBAN-Zahlendreher und doppelt eingereichte Rechnung. Lesefehler der KI werden vom Code erkannt statt übernommen. Mit einer echten Rechnung getestet, die Lesezeit danach mehr als halbiert. 33 automatische Tests.</dd>
       </dl>
-      <ul class="marken"><li>Lokale LLMs</li><li>n8n</li><li>Datenschutz</li><li>Business Case</li></ul>
+      <ul class="marken"><li>n8n</li><li>Docker</li><li>Ollama / lokale LLMs</li><li>Human in the Loop</li><li>Datenschutz</li></ul>
+      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/KI-Box-n8n-" rel="noopener">Repository auf GitHub ansehen</a></p>
     </div>
   </article>
   <article class="gross">
