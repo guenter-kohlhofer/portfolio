@@ -16,7 +16,7 @@
 | KI-Skills | Homepage-Pipeline auf GitHub Pages, drei Skills für den Trading-Alltag, Instagram-Export, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
 | Social Media | Beitrag mit großer Reichweite, Trading Radar Austria: Design-System, Faktenchecks |
-| Webseiten | Geli's Holzwerkstatt, PC-Lernseite |
+| Webseiten | Geli's Holzwerkstatt, PC-Lernseite, GLUT1-Kompass (Recherche-Website) |
 | Werdegang & Kontakt | Kurz-Lebenslauf, Werkzeuge, Kontakt per E-Mail |
 
 ## Technik
