@@ -410,7 +410,7 @@
     <div class="case-body">
       <div><h4>Ausgangslage</h4><p>Kleinbetriebe wie Kanzleien, Praxen oder Handwerksbetriebe würden Rechnungen gern mit KI erfassen, dürfen sensible Daten aber nicht in eine fremde Cloud geben. Und Sprachmodelle rechnen unzuverlässig.</p></div>
       <div><h4>Lösung</h4><p>n8n-Workflow in Docker mit einem offenen Sprachmodell auf dem eigenen Rechner. Die KI liest nur aus, alle Prüfungen laufen in getestetem Code und enden in einer Ampel. Keine Cloud, kein API-Schlüssel.</p></div>
-      <div><h4>Ergebnis</h4><p><b>6 von 6</b> Testfällen richtig eingestuft, darunter Summenfehler, IBAN-Zahlendreher und doppelt eingereichte Rechnung. <b>33</b> automatische Tests. Mit einer echten Rechnung getestet, die Lesezeit danach mehr als halbiert.</p></div>
+      <div><h4>Ergebnis</h4><p>Testset mit <b>30</b> erfundenen österreichischen Rechnungen, von Reverse Charge über Gutschrift bis zum Scan ohne Text: <b>27 von 30</b> richtig eingestuft, mit dem kleinen Modell <b>keine</b> fälschlich grüne Ampel. Die drei Fehlschläge sind im Repository offen erklärt. <b>47</b> automatische Tests, dazu ein Test mit einer echten Rechnung.</p></div>
     </div>
     <div class="case-mehr">
       <div>
