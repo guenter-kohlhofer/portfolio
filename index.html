@@ -106,6 +106,15 @@
   .marken{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0;list-style:none}
   .marken li{margin:0;font-size:.82rem;color:var(--gedimmt);border:1px solid var(--linie);border-radius:3px;padding:2px 8px}
 
+  /* Teile und Ideen */
+  .teilmarke{font:600 .82rem/1 var(--schrift);letter-spacing:.08em;text-transform:uppercase;color:var(--gelb);margin:0 0 10px}
+  .kopf p.teilmarke{color:var(--gelb);font-size:.82rem;margin:0 0 10px}
+  .teilanfang{border-top:3px solid var(--gelb);margin-top:84px}
+  .idee h3{margin-bottom:6px}
+  .ideemarke{display:inline-block;margin:0 0 8px;font:600 .75rem/1 var(--schrift);letter-spacing:.06em;text-transform:uppercase;color:var(--gelb);border:1px dashed var(--gelb);border-radius:3px;padding:4px 8px}
+  .baut{color:var(--gedimmt);font-size:.93rem;margin-top:10px}
+  .baut span{display:block;font-weight:600;color:var(--text,#e7eef4);font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
+
   /* Projektlisten */
   .liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
   .liste.drei{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px}
@@ -200,13 +209,13 @@
     <a class="name" href="#oben">Günter Kohlhofer</a>
     <nav aria-label="Abschnitte">
       <a href="#arbeitsweise">Arbeitsweise</a>
-      <a href="#projekte">Projekte</a>
-      <a href="#praxis">Praxis</a>
+      <a href="#projekte">Für Unternehmen</a>
+      <a href="#ideen">Ideen</a>
       <a href="#skills">KI-Skills</a>
       <a href="#konzepte">Konzepte</a>
       <a href="#social">Social Media</a>
-      <a href="#trading">Trading-System</a>
       <a href="#web">Webseiten</a>
+      <a href="#privat">Privat</a>
       <a href="#werdegang">Werdegang</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
@@ -247,8 +256,9 @@
 
 <section class="abschnitt wrap" id="projekte">
   <div class="kopf">
-    <h2>Sieben Projekte zum Einstieg</h2>
-    <p>Wer nur ein paar Minuten Zeit hat, sieht hier am schnellsten, wie ich arbeite.</p>
+    <p class="teilmarke">Teil 1</p>
+    <h2>Für Unternehmen</h2>
+    <p>Projekte, die Abläufe in Betrieben einfacher machen: Belege prüfen, Anfragen abwickeln, KI sicher einführen, verkaufen und abrechnen.</p>
   </div>
   <article class="gross">
     <div class="bild">
@@ -430,44 +440,6 @@
       <p class="mehr"><a href="demo/cafe-kassa.html">Demo selbst ausprobieren</a></p>
     </div>
   </article>
-  <article class="gross">
-    <div class="bild">
-      <figure style="margin:0">
-        <a href="img/aktien-kompass.jpg"><img src="img/aktien-kompass.jpg" alt="Dashboard des Aktien-Kompass: Rangliste mit Trendphase und Stärke, Kurschart mit 200-Tage-Linie, Auslöser, Stop und Szenario-Fächer für drei Monate" loading="lazy" width="1250" height="915"></a>
-        <figcaption>Dashboard mit Demo-Daten bis 02.10.2026.</figcaption>
-      </figure>
-    </div>
-    <div class="inhalt">
-      <h3>Aktien-Kompass</h3>
-      <p class="art">Öffentliches Repository: Python, interaktives Dashboard, automatische Prüfung nach EU-Recht</p>
-      <dl class="karte">
-        <dt>Ausgangslage</dt><dd>Ein schriftliches Trading-Regelwerk nützt nur, wenn man es bei jeder Aktie gleich anwendet. Wer Analysen öffentlich teilt, muss außerdem Offenlegungspflichten nach der EU-Marktmissbrauchsverordnung einhalten. Keine Anlageberatung.</dd>
-        <dt>Lösung</dt><dd>Das Werkzeug ordnet jede Aktie einer Trendphase von 1 bis 4 zu (Boden, Aufwärts, Gipfel, Abwärts) und gibt ihr eine Stärke von 0 bis 10. Harte Regeln entscheiden, ob ein Einstieg überhaupt in Frage kommt. Die Positionsgröße ergibt sich aus dem Risiko je Trade, Szenarien kommen aus 5.000 simulierten Verläufen ohne Richtungsannahme. Auf Wunsch entstehen fertige Beiträge für vier Kanäle, die vor der Freigabe automatisch auf Pflichtangaben geprüft werden.</dd>
-        <dt>Ergebnis</dt><dd class="geprueft">Läuft mit echten Kursen auf dem eigenen PC und als Demo im Browser. Jede Regel-Zahl steht an einer Stelle im Code, 30 automatische Tests, fehlende Daten werden nicht geschätzt, sondern als „nicht bewertet“ ausgewiesen. Gepostet wird nie automatisch: Die Maschine prüft, der Mensch gibt frei.</dd>
-      </dl>
-      <ul class="marken"><li>Python</li><li>pandas / NumPy</li><li>pytest</li><li>MAR Art. 20</li></ul>
-      <p class="mehr"><a href="https://guenter-kohlhofer.github.io/Aktien-Kompass/" rel="noopener">Demo ansehen</a> · <a href="https://github.com/guenter-kohlhofer/Aktien-Kompass" rel="noopener">Repository auf GitHub</a></p>
-    </div>
-  </article>
-  <article class="gross">
-    <div class="bild">
-      <figure style="margin:0">
-        <a href="img/pipeline-cockpit.jpg"><img src="img/pipeline-cockpit.jpg" alt="Pipeline-Cockpit: Marktampel Gate-0 auf Rot und gerankte Kandidatenliste mit Trigger, Abstand und Status" loading="lazy" width="1250" height="746"></a>
-        <figcaption>Pipeline-Cockpit vom August 2026, Ausschnitt. Positionen und Depotwerte sind entfernt.</figcaption>
-      </figure>
-    </div>
-    <div class="inhalt">
-      <h3>AI Trading Workbench</h3>
-      <p class="art">Öffentliches Repository: Python, Backtesting, Claude mit Projektgedächtnis</p>
-      <dl class="karte">
-        <dt>Ausgangslage</dt><dd>Swing-Trading nach festen Regeln statt nach Bauchgefühl. Keine Anlageberatung.</dd>
-        <dt>Lösung</dt><dd>Ein Watchlist-Scanner fasst Trendfilter, Relative Stärke, Volatilität, Volumen-Gate, Marktregime und Sektor-Heatmap in einer Tabelle zusammen und läuft täglich über die Windows-Aufgabenplanung. Regelwerk und KI-Workflow sind eigene Dokumente: wer was darf, was die KI nie schätzt, wo der Mensch entscheidet.</dd>
-        <dt>Ergebnis</dt><dd class="geprueft">Backtest in sechs Iterationen mit Out-of-Sample-Prüfung auf getrennten Zeitfenstern und einem zurückgehaltenen Aktien-Set. Die Schwächen sind offen dokumentiert. Veröffentlicht mit Beispielkonfiguration statt echter Depotdaten.</dd>
-      </dl>
-      <ul class="marken"><li>Python</li><li>yfinance / Finnhub</li><li>Backtesting</li><li>Governance</li></ul>
-      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/ai-trading-workbench" rel="noopener">Repository auf GitHub ansehen</a></p>
-    </div>
-  </article>
 
 
 
@@ -475,33 +447,47 @@
 
 
 
-<section class="abschnitt wrap" id="praxis">
+<section class="abschnitt wrap" id="ideen">
   <div class="kopf">
-    <h2>Weitere Praxis und Automatisierung</h2>
-    <p>Alltagsabläufe, die vorher unübersichtlich waren: verstreute Daten, alte Belege, geteilte Kosten.</p>
+    <h2>Was ich noch mit KI umsetzen könnte</h2>
+    <p>Diese Vorschläge sind <b>noch nicht gebaut</b>. Sie zeigen, wie sich meine bestehenden Projekte für Betriebe weiterentwickeln lassen, jeweils nach demselben Grundsatz: Code rechnet und prüft, ein Mensch gibt frei.</p>
   </div>
   <div class="liste drei">
-    <article class="eintrag">
-      <h3>Dateien ordnen und ausmisten</h3>
-      <p class="art">Datenmigration, Google Drive, Google Fotos</p>
-      <p>Fotos in mehreren Clouds, Dokumente auf dem alten Laptop, Kopien auf externen Festplatten: Irgendwann weiß man nicht mehr, wo was liegt. Hier wurden die Daten aus allen Quellen zusammengeführt, sortiert und ausgemistet. Doppeltes und Überflüssiges kommt ins Archiv, der Rest in eine einheitliche Ordnerstruktur mit nummerierten Themenordnern. Dieselbe Nummerierung gilt in Drive, in den Fotoalben und auf dem Laptop, so ist alles schnell wiederzufinden.</p>
-      <ul>
-        <li>Grundregel: nichts löschen, Duplikate und Unklares wandern ins Archiv.</li>
-        <li>Große Aufräumaktionen in kleinen, prüfbaren Schritten mit Protokoll.</li>
-      </ul>
-      <ul class="marken"><li>Datenmigration</li><li>Dateiorganisation</li><li>PowerShell</li></ul>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>Lieferscheine und Verträge prüfen</h3>
+      <p>Lieferscheine mit der Bestellung abgleichen oder in Verträgen Fristen und Kündigungstermine finden, ohne dass die Dokumente den Betrieb verlassen.</p>
+      <p class="baut"><span>Baut auf</span>Lokale KI-Box: gleicher Ablauf, neue Prüfregeln.</p>
     </article>
-    <article class="eintrag">
-      <h3>Befunde und Belege digitalisiert</h3>
-      <p class="art">Dokumentenerfassung und Auswertung, hier ohne Daten</p>
-      <p>Belege und Befunde aus mehr als einem Jahrzehnt eingescannt, geordnet und ausgewertet: Ausgaben und Rückerstattungen über alle Jahre berechnet, daraus Übersichten für Ärzte und Behörden erstellt.</p>
-      <ul class="marken"><li>Scannen und Ablage</li><li>Tabellen</li><li>Zielgruppengerechte Texte</li></ul>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>E-Mail-Anfragen vorsortieren</h3>
+      <p>Eingehende Anfragen werden nach Thema und Dringlichkeit sortiert und bekommen einen Antwortentwurf. Verschickt wird erst nach Freigabe.</p>
+      <p class="baut"><span>Baut auf</span>IT-Anfragen mit Power Automate.</p>
     </article>
-    <article class="eintrag">
-      <h3>Fahrtenbuch mit Kostenaufteilung</h3>
-      <p class="art">Web-App, HTML und JavaScript</p>
-      <p>Wenn zwei Personen dasselbe Auto fahren, ist schnell unklar, wer wie viele Kilometer gefahren ist und welchen Anteil an Sprit und Abnutzung trägt. Das Fahrtenbuch trennt die Fahrten nach Person und teilt die Kosten nachvollziehbar auf.</p>
-      <ul class="marken"><li>Web-App</li><li>Kostenaufteilung</li></ul>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>Angebote aus Anfragen entwerfen</h3>
+      <p>Aus einer Kundenanfrage und der eigenen Preisliste entsteht ein Angebotsentwurf. Preise und Summen rechnet der Code, nicht das Sprachmodell.</p>
+      <p class="baut"><span>Baut auf</span>Inserate aus Handyfotos: Texte nach festen Regeln, geprüft in Code.</p>
+    </article>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>Fragen an interne Dokumente</h3>
+      <p>Mitarbeitende fragen Handbücher, Arbeitsanweisungen und Protokolle ab und bekommen Antworten mit Quellenangabe, auf Wunsch lokal betrieben.</p>
+      <p class="baut"><span>Baut auf</span>KI im Betrieb einführen und Artikel-Archiv.</p>
+    </article>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>Tagesabschluss an die Buchhaltung</h3>
+      <p>Die Kassendaten werden am Abend zusammengefasst, Abweichungen markiert und als Vorerfassung an die Buchhaltung übergeben.</p>
+      <p class="baut"><span>Baut auf</span>Café-Kassa und die Vorerfassung der KI-Box.</p>
+    </article>
+    <article class="eintrag idee">
+      <p class="ideemarke">Idee</p>
+      <h3>Beiträge für den Firmenauftritt</h3>
+      <p>Beiträge für Website und Social Media, recherchiert und mit Quellen belegt, im einheitlichen Design des Betriebs. Veröffentlicht wird erst nach Freigabe.</p>
+      <p class="baut"><span>Baut auf</span>Social-Media-Beiträge und Artikel-Archiv.</p>
     </article>
   </div>
 </section>
@@ -517,16 +503,6 @@
       <p class="art">Claude-Skill, PowerShell, GitHub CLI</p>
       <p>Von der Beschreibung zur Live-Seite ohne Handarbeit: Datenschutz-Check (Schriften lokal, keine privaten Daten im Code), Bestätigung vor dem Veröffentlichen, Commit mit neutraler Identität, Warten auf den Build und Prüfung, ob die Seite erreichbar ist. Diese Seite ist damit veröffentlicht.</p>
       <ul class="marken"><li>Git</li><li>GitHub Pages</li><li>Datenschutz</li></ul>
-    </article>
-    <article class="eintrag">
-      <h3>Drei Skills für den Trading-Alltag</h3>
-      <p class="art">Claude-Skills mit Projektgedächtnis</p>
-      <ul>
-        <li><b>Start:</b> zehn feste Schritte, vom letzten Stand über Nachrichten, Kurse und Sektoren bis zu Signaltabelle und Aufgaben.</li>
-        <li><b>Selbst-Check:</b> sucht im Projektgedächtnis nach veralteten Verweisen und Widersprüchen und behebt sie, ohne eine funktionierende Regel zu verschlechtern. Seit Version 3 mit harten Größenlimits, etwa höchstens 25 Regeln, damit das Gedächtnis nicht unkontrolliert wächst.</li>
-        <li><b>Abschluss:</b> sichert vor dem Ende alles, was die nächste Sitzung wissen muss.</li>
-      </ul>
-      <ul class="marken"><li>Routinen</li><li>Qualitätssicherung</li></ul>
     </article>
     <article class="eintrag">
       <h3>Projekte sichern und umziehen</h3>
@@ -616,6 +592,116 @@
   </div>
 </section>
 
+<section class="abschnitt wrap" id="web">
+  <div class="kopf">
+    <h2>Webseiten für Betriebe</h2>
+    <p>Veröffentlicht ohne Tracking und ohne externe Schriften.</p>
+  </div>
+  <div class="liste">
+    <article class="eintrag">
+      <h3>Geli's Holzwerkstatt</h3>
+      <p class="art">Website eines Familienbetriebs</p>
+      <a class="schau" href="https://kohlhofer.net/" rel="noopener"><img src="img/holzwerkstatt.jpg" alt="Startseite von Geli's Holzwerkstatt" loading="lazy" width="1200" height="750"></a>
+      <p>Auftritt für handgemachte Holzprodukte mit Produktseiten, Galerie, Impressum und Datenschutz. Dazu ein Skript, das Produktfotos automatisch für das Web verkleinert und optimiert.</p>
+      <ul class="marken"><li>HTML/CSS</li><li>Bildoptimierung</li></ul>
+      <p class="mehr"><a href="https://kohlhofer.net/" rel="noopener">kohlhofer.net ansehen</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="abschnitt wrap teilanfang" id="privat">
+  <div class="kopf">
+    <p class="teilmarke">Teil 2</p>
+    <h2>Für Privatpersonen</h2>
+    <p>Projekte aus dem eigenen Alltag: Geld anlegen, Ordnung halten, Wissen aufbereiten. Hier probiere ich neue Werkzeuge oft zuerst aus.</p>
+  </div>
+  <article class="gross">
+    <div class="bild">
+      <figure style="margin:0">
+        <a href="img/aktien-kompass.jpg"><img src="img/aktien-kompass.jpg" alt="Dashboard des Aktien-Kompass: Rangliste mit Trendphase und Stärke, Kurschart mit 200-Tage-Linie, Auslöser, Stop und Szenario-Fächer für drei Monate" loading="lazy" width="1250" height="915"></a>
+        <figcaption>Dashboard mit Demo-Daten bis 02.10.2026.</figcaption>
+      </figure>
+    </div>
+    <div class="inhalt">
+      <h3>Aktien-Kompass</h3>
+      <p class="art">Öffentliches Repository: Python, interaktives Dashboard, automatische Prüfung nach EU-Recht</p>
+      <dl class="karte">
+        <dt>Ausgangslage</dt><dd>Ein schriftliches Trading-Regelwerk nützt nur, wenn man es bei jeder Aktie gleich anwendet. Wer Analysen öffentlich teilt, muss außerdem Offenlegungspflichten nach der EU-Marktmissbrauchsverordnung einhalten. Keine Anlageberatung.</dd>
+        <dt>Lösung</dt><dd>Das Werkzeug ordnet jede Aktie einer Trendphase von 1 bis 4 zu (Boden, Aufwärts, Gipfel, Abwärts) und gibt ihr eine Stärke von 0 bis 10. Harte Regeln entscheiden, ob ein Einstieg überhaupt in Frage kommt. Die Positionsgröße ergibt sich aus dem Risiko je Trade, Szenarien kommen aus 5.000 simulierten Verläufen ohne Richtungsannahme. Auf Wunsch entstehen fertige Beiträge für vier Kanäle, die vor der Freigabe automatisch auf Pflichtangaben geprüft werden.</dd>
+        <dt>Ergebnis</dt><dd class="geprueft">Läuft mit echten Kursen auf dem eigenen PC und als Demo im Browser. Jede Regel-Zahl steht an einer Stelle im Code, 30 automatische Tests, fehlende Daten werden nicht geschätzt, sondern als „nicht bewertet“ ausgewiesen. Gepostet wird nie automatisch: Die Maschine prüft, der Mensch gibt frei.</dd>
+      </dl>
+      <ul class="marken"><li>Python</li><li>pandas / NumPy</li><li>pytest</li><li>MAR Art. 20</li></ul>
+      <p class="mehr"><a href="https://guenter-kohlhofer.github.io/Aktien-Kompass/" rel="noopener">Demo ansehen</a> · <a href="https://github.com/guenter-kohlhofer/Aktien-Kompass" rel="noopener">Repository auf GitHub</a></p>
+    </div>
+  </article>
+  <article class="gross">
+    <div class="bild">
+      <figure style="margin:0">
+        <a href="img/pipeline-cockpit.jpg"><img src="img/pipeline-cockpit.jpg" alt="Pipeline-Cockpit: Marktampel Gate-0 auf Rot und gerankte Kandidatenliste mit Trigger, Abstand und Status" loading="lazy" width="1250" height="746"></a>
+        <figcaption>Pipeline-Cockpit vom August 2026, Ausschnitt. Positionen und Depotwerte sind entfernt.</figcaption>
+      </figure>
+    </div>
+    <div class="inhalt">
+      <h3>AI Trading Workbench</h3>
+      <p class="art">Öffentliches Repository: Python, Backtesting, Claude mit Projektgedächtnis</p>
+      <dl class="karte">
+        <dt>Ausgangslage</dt><dd>Swing-Trading nach festen Regeln statt nach Bauchgefühl. Keine Anlageberatung.</dd>
+        <dt>Lösung</dt><dd>Ein Watchlist-Scanner fasst Trendfilter, Relative Stärke, Volatilität, Volumen-Gate, Marktregime und Sektor-Heatmap in einer Tabelle zusammen und läuft täglich über die Windows-Aufgabenplanung. Regelwerk und KI-Workflow sind eigene Dokumente: wer was darf, was die KI nie schätzt, wo der Mensch entscheidet.</dd>
+        <dt>Ergebnis</dt><dd class="geprueft">Backtest in sechs Iterationen mit Out-of-Sample-Prüfung auf getrennten Zeitfenstern und einem zurückgehaltenen Aktien-Set. Die Schwächen sind offen dokumentiert. Veröffentlicht mit Beispielkonfiguration statt echter Depotdaten.</dd>
+      </dl>
+      <ul class="marken"><li>Python</li><li>yfinance / Finnhub</li><li>Backtesting</li><li>Governance</li></ul>
+      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/ai-trading-workbench" rel="noopener">Repository auf GitHub ansehen</a></p>
+    </div>
+  </article>
+</section>
+
+<section class="abschnitt wrap" id="praxis">
+  <div class="kopf">
+    <h2>Ordnung im Alltag</h2>
+    <p>Alltagsabläufe, die vorher unübersichtlich waren: verstreute Daten, alte Belege, geteilte Kosten. Dazu eine Lernseite und eine Recherche für Familien.</p>
+  </div>
+  <div class="liste drei">
+    <article class="eintrag">
+      <h3>Dateien ordnen und ausmisten</h3>
+      <p class="art">Datenmigration, Google Drive, Google Fotos</p>
+      <p>Fotos in mehreren Clouds, Dokumente auf dem alten Laptop, Kopien auf externen Festplatten: Irgendwann weiß man nicht mehr, wo was liegt. Hier wurden die Daten aus allen Quellen zusammengeführt, sortiert und ausgemistet. Doppeltes und Überflüssiges kommt ins Archiv, der Rest in eine einheitliche Ordnerstruktur mit nummerierten Themenordnern. Dieselbe Nummerierung gilt in Drive, in den Fotoalben und auf dem Laptop, so ist alles schnell wiederzufinden.</p>
+      <ul>
+        <li>Grundregel: nichts löschen, Duplikate und Unklares wandern ins Archiv.</li>
+        <li>Große Aufräumaktionen in kleinen, prüfbaren Schritten mit Protokoll.</li>
+      </ul>
+      <ul class="marken"><li>Datenmigration</li><li>Dateiorganisation</li><li>PowerShell</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>Befunde und Belege digitalisiert</h3>
+      <p class="art">Dokumentenerfassung und Auswertung, hier ohne Daten</p>
+      <p>Belege und Befunde aus mehr als einem Jahrzehnt eingescannt, geordnet und ausgewertet: Ausgaben und Rückerstattungen über alle Jahre berechnet, daraus Übersichten für Ärzte und Behörden erstellt.</p>
+      <ul class="marken"><li>Scannen und Ablage</li><li>Tabellen</li><li>Zielgruppengerechte Texte</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>Fahrtenbuch mit Kostenaufteilung</h3>
+      <p class="art">Web-App, HTML und JavaScript</p>
+      <p>Wenn zwei Personen dasselbe Auto fahren, ist schnell unklar, wer wie viele Kilometer gefahren ist und welchen Anteil an Sprit und Abnutzung trägt. Das Fahrtenbuch trennt die Fahrten nach Person und teilt die Kosten nachvollziehbar auf.</p>
+      <ul class="marken"><li>Web-App</li><li>Kostenaufteilung</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>PC-Werkstatt</h3>
+      <p class="art">Persönliche Lernseite, an einem Tag gebaut und veröffentlicht</p>
+      <a class="schau" href="https://traderadarat.github.io/harry/" rel="noopener"><img src="img/pc-werkstatt.jpg" alt="Startseite der PC-Werkstatt mit Lernschritten" loading="lazy" width="1200" height="750"></a>
+      <p>Schritt-für-Schritt-Lernseite, mit der eine Person ohne Vorkenntnisse den Umgang mit dem Computer lernt: Zehnfingersystem als Spiel, Maus, Tastenkürzel, Übungs-Word und -Excel, Dateien und sichere E-Mails. Der Fortschritt wird nur im eigenen Browser gespeichert.</p>
+      <ul class="marken"><li>Didaktik</li><li>localStorage</li></ul>
+      <p class="mehr"><a href="https://traderadarat.github.io/harry/" rel="noopener">Lernseite ansehen</a></p>
+    </article>
+    <article class="eintrag">
+      <h3>GLUT1-Kompass</h3>
+      <p class="art">Recherche-Website zu einer seltenen Stoffwechselerkrankung</p>
+      <a class="schau" href="https://traderadarat.github.io/glut1-kompass/" rel="noopener"><img src="img/glut1-kompass.jpg" alt="Startseite des GLUT1-Kompass mit Grafik zur Blut-Hirn-Schranke und Inhaltsverzeichnis" loading="lazy" width="1200" height="750"></a>
+      <p>Umfangreiche Recherche zum GLUT1-Defizienz-Syndrom, aufbereitet für betroffene Familien: Therapie und Forschungsstand, ketogene Spezialprodukte mit Preisen und Bezugsquellen, Kostenübernahme in Österreich und ein Vergleich von 28 Ländern. Rund 200 Links führen direkt zu den Quellen, das Inhaltsverzeichnis lässt sich einklappen.</p>
+      <ul class="marken"><li>Recherche</li><li>Quellenarbeit</li><li>HTML/CSS</li></ul>
+      <p class="mehr"><a href="https://traderadarat.github.io/glut1-kompass/" rel="noopener">GLUT1-Kompass ansehen</a></p>
+    </article>
+  </div>
+</section>
+
 <section class="abschnitt wrap" id="trading">
   <div class="kopf">
     <h2>Das Trading-System im Detail</h2>
@@ -652,38 +738,15 @@
       <p>Lösung: eine zentrale Übergabedatei, die jede Sitzung zuerst liest und in die alle Seiten schreiben, eine feste Lesereihenfolge der Quelldateien und eine Frische-Regel. Ist der Datenstand veraltet, geben geplante Aufgaben keine Empfehlung mehr ab, sondern melden den Ausfall. Die Aufgabenplanung wurde dabei von 15 auf 7 Aufgaben vereinfacht.</p>
       <ul class="marken"><li>Single Source of Truth</li><li>Ausfallsicherheit</li><li>KI-Orchestrierung</li></ul>
     </article>
-  </div>
-</section>
-
-<section class="abschnitt wrap" id="web">
-  <div class="kopf">
-    <h2>Webseiten und Web-Apps</h2>
-    <p>Veröffentlicht ohne Tracking und ohne externe Schriften.</p>
-  </div>
-  <div class="liste">
     <article class="eintrag">
-      <h3>Geli's Holzwerkstatt</h3>
-      <p class="art">Website eines Familienbetriebs</p>
-      <a class="schau" href="https://kohlhofer.net/" rel="noopener"><img src="img/holzwerkstatt.jpg" alt="Startseite von Geli's Holzwerkstatt" loading="lazy" width="1200" height="750"></a>
-      <p>Auftritt für handgemachte Holzprodukte mit Produktseiten, Galerie, Impressum und Datenschutz. Dazu ein Skript, das Produktfotos automatisch für das Web verkleinert und optimiert.</p>
-      <ul class="marken"><li>HTML/CSS</li><li>Bildoptimierung</li></ul>
-      <p class="mehr"><a href="https://kohlhofer.net/" rel="noopener">kohlhofer.net ansehen</a></p>
-    </article>
-    <article class="eintrag">
-      <h3>PC-Werkstatt</h3>
-      <p class="art">Persönliche Lernseite, an einem Tag gebaut und veröffentlicht</p>
-      <a class="schau" href="https://traderadarat.github.io/harry/" rel="noopener"><img src="img/pc-werkstatt.jpg" alt="Startseite der PC-Werkstatt mit Lernschritten" loading="lazy" width="1200" height="750"></a>
-      <p>Schritt-für-Schritt-Lernseite, mit der eine Person ohne Vorkenntnisse den Umgang mit dem Computer lernt: Zehnfingersystem als Spiel, Maus, Tastenkürzel, Übungs-Word und -Excel, Dateien und sichere E-Mails. Der Fortschritt wird nur im eigenen Browser gespeichert.</p>
-      <ul class="marken"><li>Didaktik</li><li>localStorage</li></ul>
-      <p class="mehr"><a href="https://traderadarat.github.io/harry/" rel="noopener">Lernseite ansehen</a></p>
-    </article>
-    <article class="eintrag">
-      <h3>GLUT1-Kompass</h3>
-      <p class="art">Recherche-Website zu einer seltenen Stoffwechselerkrankung</p>
-      <a class="schau" href="https://traderadarat.github.io/glut1-kompass/" rel="noopener"><img src="img/glut1-kompass.jpg" alt="Startseite des GLUT1-Kompass mit Grafik zur Blut-Hirn-Schranke und Inhaltsverzeichnis" loading="lazy" width="1200" height="750"></a>
-      <p>Umfangreiche Recherche zum GLUT1-Defizienz-Syndrom, aufbereitet für betroffene Familien: Therapie und Forschungsstand, ketogene Spezialprodukte mit Preisen und Bezugsquellen, Kostenübernahme in Österreich und ein Vergleich von 28 Ländern. Rund 200 Links führen direkt zu den Quellen, das Inhaltsverzeichnis lässt sich einklappen.</p>
-      <ul class="marken"><li>Recherche</li><li>Quellenarbeit</li><li>HTML/CSS</li></ul>
-      <p class="mehr"><a href="https://traderadarat.github.io/glut1-kompass/" rel="noopener">GLUT1-Kompass ansehen</a></p>
+      <h3>Drei Skills für den Trading-Alltag</h3>
+      <p class="art">Claude-Skills mit Projektgedächtnis</p>
+      <ul>
+        <li><b>Start:</b> zehn feste Schritte, vom letzten Stand über Nachrichten, Kurse und Sektoren bis zu Signaltabelle und Aufgaben.</li>
+        <li><b>Selbst-Check:</b> sucht im Projektgedächtnis nach veralteten Verweisen und Widersprüchen und behebt sie, ohne eine funktionierende Regel zu verschlechtern. Seit Version 3 mit harten Größenlimits, etwa höchstens 25 Regeln, damit das Gedächtnis nicht unkontrolliert wächst.</li>
+        <li><b>Abschluss:</b> sichert vor dem Ende alles, was die nächste Sitzung wissen muss.</li>
+      </ul>
+      <ul class="marken"><li>Routinen</li><li>Qualitätssicherung</li></ul>
     </article>
   </div>
 </section>
