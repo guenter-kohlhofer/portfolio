@@ -89,9 +89,10 @@
 
   /* Große Projekte */
   .gross{background:var(--flaeche);border:1px solid var(--linie);border-radius:6px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:26px;overflow:hidden}
-  .gross .bild{background:var(--bildgrund);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;border-right:1px solid var(--linie)}
+  .gross .bild{background:var(--bildgrund);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:44px 30px 30px;border-right:1px solid var(--linie)}
   .gross:nth-of-type(even) .bild{order:2;border-right:0;border-left:1px solid var(--linie)}
   .gross .bild a,.gross .bild .rahmen{display:block;border:1px solid var(--linie-stark);border-radius:4px;overflow:hidden}
+  .gross .bild > *{position:sticky;top:96px}
   .gross .bild a.schmal{max-width:300px}
   .gross .bild svg{width:100%;height:auto;max-width:460px}
   .gross .bild figcaption,.gross .bild .unterschrift{color:var(--gedimmt);font-size:.86rem;margin-top:12px;text-align:center}
@@ -251,51 +252,6 @@
   </div>
   <article class="gross">
     <div class="bild">
-      <svg viewBox="0 0 460 300" role="img" aria-label="Schema: Aus einem schiefen Handyfoto mit Etikett wird ein gerades Bild im Format 4:3 und daraus ein fertiges Inserat mit Text und Preis">
-        <g font-family="Plex,Segoe UI,Arial,sans-serif" font-size="13" fill="#e7eef4">
-          <!-- Handyfoto -->
-          <g transform="rotate(-9 78 120)">
-            <rect x="28" y="52" width="100" height="136" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
-            <rect x="46" y="92" width="64" height="62" fill="#b9c6cc" stroke="#14202b" stroke-width="1.5"/>
-            <rect x="80" y="136" width="36" height="14" fill="#fff" stroke="#14202b" stroke-width="1.2"/>
-            <path d="M85 141h26M85 146h18" stroke="#14202b" stroke-width="1"/>
-          </g>
-          <text x="78" y="228" text-anchor="middle" font-weight="600">Handyfoto</text>
-          <text x="78" y="246" text-anchor="middle" fill="#a3b3c1">schief, mit Etikett</text>
-          <path d="M142 120h28m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
-          <!-- aufbereitet -->
-          <rect x="180" y="72" width="128" height="96" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
-          <rect x="212" y="88" width="64" height="62" fill="#b9c6cc" stroke="#14202b" stroke-width="1.5"/>
-          <path d="M180 60v-8h128v8" fill="none" stroke="#f2b705" stroke-width="3"/>
-          <text x="244" y="46" text-anchor="middle" font-size="12" fill="#a3b3c1">4:3</text>
-          <text x="244" y="228" text-anchor="middle" font-weight="600">Aufbereitet</text>
-          <text x="244" y="246" text-anchor="middle" fill="#a3b3c1">gerade, Etikett entfernt</text>
-          <path d="M318 120h28m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
-          <!-- Inserat -->
-          <rect x="356" y="46" width="90" height="148" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
-          <rect x="364" y="54" width="74" height="54" fill="#b9c6cc" stroke="#14202b" stroke-width="1.2"/>
-          <path d="M364 120h74M364 131h74M364 142h52" stroke="#14202b" stroke-width="2"/>
-          <rect x="364" y="160" width="46" height="22" fill="#f2b705" stroke="#14202b" stroke-width="1.2"/>
-          <text x="387" y="176" text-anchor="middle" font-weight="600" font-size="13" fill="#13212e">€</text>
-          <text x="401" y="228" text-anchor="middle" font-weight="600">Inserat</text>
-          <text x="401" y="246" text-anchor="middle" fill="#a3b3c1">Text und Preis</text>
-        </g>
-      </svg>
-    </div>
-    <div class="inhalt">
-      <h3>Inserate aus Handyfotos</h3>
-      <p class="art">Claude-Skill für Willhaben, Bildbearbeitung mit Python, MCP-Server mit Regelprüfung</p>
-      <dl class="karte">
-        <dt>Ausgangslage</dt><dd>Gebrauchte Ware zu inserieren heißt: jedes Foto zuschneiden, jeden Text einzeln schreiben.</dd>
-        <dt>Lösung</dt><dd>Man fotografiert ein Produkt mit dem Handy und lädt die Bilder hoch. Sie werden automatisch gedreht, begradigt, einheitlich im Format 4:3 zugeschnitten und farblich korrigiert. Fremde Etiketten und Seriennummern werden wegretuschiert. Ein eigener MCP-Server schreibt die Inserate für willhaben, Shpock, eBay, Facebook Marketplace und Vinted, prüft sie auf typische Fehler wie Telefonnummer im Text oder unzulässigen Gewährleistungsausschluss und vergleicht Entwürfe. Die Regeln stecken in getestetem Python-Code, nicht im Prompt.</dd>
-        <dt>Ergebnis</dt><dd class="geprueft">Fertige Anzeigentexte mit Preisempfehlung, gebündelt als Paket mit einem Ordner je Produkt, zum Weiterschicken per WhatsApp. Bilder einheitlich höchstens 1600 × 1200 Pixel und unter 700 KB, mit Kontaktbogen zur Kontrolle. Ein Produkt, fünf Plattformen, Prüfung mit Punkten von 0 bis 100, abgesichert durch 15 automatische Tests. Einmal als Skill beschrieben, danach für jedes neue Produkt mit einem Satz wiederholbar.</dd>
-      </dl>
-      <ul class="marken"><li>Pillow / NumPy</li><li>MCP</li><li>pytest</li><li>E-Commerce</li></ul>
-      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/inserat-mcp" rel="noopener">MCP-Server auf GitHub ansehen</a></p>
-    </div>
-  </article>
-  <article class="gross">
-    <div class="bild">
       <figure style="margin:0">
         <a href="img/ki-box-freigabe.jpg"><img src="img/ki-box-freigabe.jpg" alt="Freigabe-Seite der KI-Box: rote Ampel, weil Netto plus Steuer 259,16 Euro ergibt, auf der Rechnung aber 268,00 Euro stehen" loading="lazy" width="900" height="1206"></a>
         <figcaption>Freigabe-Seite mit erfundener Testrechnung: Der Code findet einen Summenfehler von 8,84 €, den die KI nur abgelesen hat.</figcaption>
@@ -411,6 +367,51 @@
       </dl>
       <ul class="marken"><li>EU-KI-Verordnung</li><li>DSGVO</li><li>Schulung</li><li>Change Management</li></ul>
       <p class="mehr"><a href="ki-im-betrieb/">Unterlagen ansehen</a></p>
+    </div>
+  </article>
+  <article class="gross">
+    <div class="bild">
+      <svg viewBox="0 0 460 300" role="img" aria-label="Schema: Aus einem schiefen Handyfoto mit Etikett wird ein gerades Bild im Format 4:3 und daraus ein fertiges Inserat mit Text und Preis">
+        <g font-family="Plex,Segoe UI,Arial,sans-serif" font-size="13" fill="#e7eef4">
+          <!-- Handyfoto -->
+          <g transform="rotate(-9 78 120)">
+            <rect x="28" y="52" width="100" height="136" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
+            <rect x="46" y="92" width="64" height="62" fill="#b9c6cc" stroke="#14202b" stroke-width="1.5"/>
+            <rect x="80" y="136" width="36" height="14" fill="#fff" stroke="#14202b" stroke-width="1.2"/>
+            <path d="M85 141h26M85 146h18" stroke="#14202b" stroke-width="1"/>
+          </g>
+          <text x="78" y="228" text-anchor="middle" font-weight="600">Handyfoto</text>
+          <text x="78" y="246" text-anchor="middle" fill="#a3b3c1">schief, mit Etikett</text>
+          <path d="M142 120h28m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
+          <!-- aufbereitet -->
+          <rect x="180" y="72" width="128" height="96" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
+          <rect x="212" y="88" width="64" height="62" fill="#b9c6cc" stroke="#14202b" stroke-width="1.5"/>
+          <path d="M180 60v-8h128v8" fill="none" stroke="#f2b705" stroke-width="3"/>
+          <text x="244" y="46" text-anchor="middle" font-size="12" fill="#a3b3c1">4:3</text>
+          <text x="244" y="228" text-anchor="middle" font-weight="600">Aufbereitet</text>
+          <text x="244" y="246" text-anchor="middle" fill="#a3b3c1">gerade, Etikett entfernt</text>
+          <path d="M318 120h28m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
+          <!-- Inserat -->
+          <rect x="356" y="46" width="90" height="148" fill="#fff" stroke="#14202b" stroke-width="1.5"/>
+          <rect x="364" y="54" width="74" height="54" fill="#b9c6cc" stroke="#14202b" stroke-width="1.2"/>
+          <path d="M364 120h74M364 131h74M364 142h52" stroke="#14202b" stroke-width="2"/>
+          <rect x="364" y="160" width="46" height="22" fill="#f2b705" stroke="#14202b" stroke-width="1.2"/>
+          <text x="387" y="176" text-anchor="middle" font-weight="600" font-size="13" fill="#13212e">€</text>
+          <text x="401" y="228" text-anchor="middle" font-weight="600">Inserat</text>
+          <text x="401" y="246" text-anchor="middle" fill="#a3b3c1">Text und Preis</text>
+        </g>
+      </svg>
+    </div>
+    <div class="inhalt">
+      <h3>Inserate aus Handyfotos</h3>
+      <p class="art">Claude-Skill für Willhaben, Bildbearbeitung mit Python, MCP-Server mit Regelprüfung</p>
+      <dl class="karte">
+        <dt>Ausgangslage</dt><dd>Gebrauchte Ware zu inserieren heißt: jedes Foto zuschneiden, jeden Text einzeln schreiben.</dd>
+        <dt>Lösung</dt><dd>Man fotografiert ein Produkt mit dem Handy und lädt die Bilder hoch. Sie werden automatisch gedreht, begradigt, einheitlich im Format 4:3 zugeschnitten und farblich korrigiert. Fremde Etiketten und Seriennummern werden wegretuschiert. Ein eigener MCP-Server schreibt die Inserate für willhaben, Shpock, eBay, Facebook Marketplace und Vinted, prüft sie auf typische Fehler wie Telefonnummer im Text oder unzulässigen Gewährleistungsausschluss und vergleicht Entwürfe. Die Regeln stecken in getestetem Python-Code, nicht im Prompt.</dd>
+        <dt>Ergebnis</dt><dd class="geprueft">Fertige Anzeigentexte mit Preisempfehlung, gebündelt als Paket mit einem Ordner je Produkt, zum Weiterschicken per WhatsApp. Bilder einheitlich höchstens 1600 × 1200 Pixel und unter 700 KB, mit Kontaktbogen zur Kontrolle. Ein Produkt, fünf Plattformen, Prüfung mit Punkten von 0 bis 100, abgesichert durch 15 automatische Tests. Einmal als Skill beschrieben, danach für jedes neue Produkt mit einem Satz wiederholbar.</dd>
+      </dl>
+      <ul class="marken"><li>Pillow / NumPy</li><li>MCP</li><li>pytest</li><li>E-Commerce</li></ul>
+      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/inserat-mcp" rel="noopener">MCP-Server auf GitHub ansehen</a></p>
     </div>
   </article>
   <article class="gross">
