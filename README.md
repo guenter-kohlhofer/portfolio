@@ -11,7 +11,7 @@
 | Bereich | Beispiele |
 |---|---|
 | Sieben Projekte zum Einstieg | Willhaben-Inserate aus Handyfotos mit [inserat-mcp](https://github.com/guenter-kohlhofer/inserat-mcp), lokale KI-Box für Kleinbetriebe, [IT-Anfragen mit Power Automate](https://github.com/guenter-kohlhofer/m365-it-anfragen) (Microsoft-365-Fallstudie, Entwurf), [KI im Betrieb einführen](ki-im-betrieb/) (Richtlinie, Schulung, Rollout), [Aktien-Kompass](https://github.com/guenter-kohlhofer/Aktien-Kompass) (mit Demo), [AI Trading Workbench](https://github.com/guenter-kohlhofer/ai-trading-workbench), Café-Kassa (mit Demo) |
-| Praxis & Automatisierung | Ordnung in Cloud und Laptop, digitalisierte Gesundheitsakte (ohne Daten), Fahrtenbuch für ein geteiltes Auto |
+| Praxis & Automatisierung | Ordnung in Cloud und Laptop, digitalisierte Gesundheitsakte (ohne Daten), Fahrtenbuch für Fahrgemeinschaften |
 | Trading-System im Detail | Tägliche Aufrufkette mit rund 50 Python-Skripten, geplante KI-Aufgaben, Studien mit Gegenproben |
 | KI-Skills | Homepage-Pipeline auf GitHub Pages, drei Skills für den Trading-Alltag, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
