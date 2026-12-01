@@ -15,9 +15,8 @@
 | KI-Skills | Homepage-Pipeline auf GitHub Pages, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
 | Social Media | Beitrag mit großer Reichweite, Trading Radar Austria: Design-System, Faktenchecks |
-| Webseiten für Betriebe | Geli's Holzwerkstatt |
 | **Privat und im Alltag** | [Aktien-Kompass](https://github.com/guenter-kohlhofer/Aktien-Kompass) (mit Demo), [AI Trading Workbench](https://github.com/guenter-kohlhofer/ai-trading-workbench) |
-| Ordnung im Alltag | Dateien ordnen und ausmisten, Befunde und Belege digitalisiert (ohne Daten), Fahrtenbuch mit Kostenaufteilung, PC-Lernseite, GLUT1-Kompass (Recherche-Website) |
+| Ordnung im Alltag | Dateien ordnen und ausmisten, Befunde und Belege digitalisiert (ohne Daten), Fahrtenbuch mit Kostenaufteilung, Geli's Holzwerkstatt, PC-Lernseite, GLUT1-Kompass (Recherche-Website) |
 | Trading-System im Detail | Tägliche Aufrufkette mit rund 50 Python-Skripten, geplante KI-Aufgaben, Studien mit Gegenproben, drei Skills für den Trading-Alltag |
 | Werdegang & Kontakt | Kurz-Lebenslauf, Werkzeuge, Kontakt per E-Mail |
 
