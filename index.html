@@ -308,6 +308,7 @@
         <dt>Ausgangslage</dt><dd>Kanzleien und Praxen würden Rechnungen gern mit KI erfassen, dürfen sensible Daten aber nicht in eine fremde Cloud geben. Und Sprachmodelle rechnen unzuverlässig.</dd>
         <dt>Lösung</dt><dd>Eine Rechnung wird in ein Formular hochgeladen. Ein offenes Sprachmodell auf dem eigenen Rechner liest sie aus, fester Code prüft Pflichtangaben, Summen, Steuersatz, UID, IBAN und Dubletten und zeigt eine Ampel. Ein Mensch gibt frei. Dann landet die Rechnung in der Vorerfassung für die Buchhaltung und die Zahlungsfrist im Kalender. Keine Cloud, kein API-Schlüssel.</dd>
         <dt>Ergebnis</dt><dd class="geprueft">6 von 6 Testfällen richtig eingestuft, darunter Summenfehler, IBAN-Zahlendreher und doppelt eingereichte Rechnung. Lesefehler der KI werden vom Code erkannt statt übernommen. Mit einer echten Rechnung getestet, die Lesezeit danach mehr als halbiert. 33 automatische Tests.</dd>
+        <dt>Ausblick</dt><dd>Rechnungen sind der erste Anwendungsfall. Dasselbe Prinzip passt auch für Lieferscheine, Verträge oder Bewerbungen: Dokument hochladen, lokale KI liest, fester Code prüft, ein Mensch gibt frei. Gebaut und getestet ist bisher nur der Rechnungsfall.</dd>
       </dl>
       <ul class="marken"><li>n8n</li><li>Docker</li><li>Ollama / lokale LLMs</li><li>Human in the Loop</li><li>Datenschutz</li></ul>
       <p class="mehr"><a href="https://github.com/guenter-kohlhofer/KI-Box-n8n-" rel="noopener">Repository auf GitHub ansehen</a></p>
