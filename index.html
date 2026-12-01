@@ -201,10 +201,10 @@
       <a href="#arbeitsweise">Arbeitsweise</a>
       <a href="#projekte">Projekte</a>
       <a href="#praxis">Praxis</a>
-      <a href="#trading">Trading-System</a>
       <a href="#skills">KI-Skills</a>
       <a href="#konzepte">Konzepte</a>
       <a href="#social">Social Media</a>
+      <a href="#trading">Trading-System</a>
       <a href="#web">Webseiten</a>
       <a href="#werdegang">Werdegang</a>
       <a href="#kontakt">Kontakt</a>
@@ -434,6 +434,22 @@
   </article>
   <article class="gross">
     <div class="bild">
+      <a class="schmal" href="demo/cafe-kassa.html"><img src="img/cafe-kassa-detail.jpg" alt="Ausschnitt der Café-Kassa: Körberl mit vier Posten, zu zahlender Betrag und Zahlenfeld" loading="lazy" width="380" height="614"></a>
+    </div>
+    <div class="inhalt">
+      <h3>Café-Kassa</h3>
+      <p class="art">HTML und JavaScript in einer Datei, läuft offline</p>
+      <dl class="karte">
+        <dt>Ausgangslage</dt><dd>In einem Café in Graz wurde mit Papier und Excel abgerechnet.</dd>
+        <dt>Lösung</dt><dd>Ein schlankes, auf das Café zugeschnittenes Kassensystem. Es läuft im Browser und damit auf verschiedenen Geräten, etwa einem Surface-Tablet oder einem Kassendisplay, ohne Installation und ohne Internet. Mit Schichtjournal, Kassasturz, Archiv und Datensicherung. Der Excel-Export passt zu den bestehenden Arbeitsmappen.</dd>
+        <dt>Ergebnis</dt><dd class="geprueft">Im echten Einsatz im Café. Beim Nachbauen der Logik wurden vier Fehler in den bisherigen Tabellen entdeckt. Keine Installation, keine laufenden Kosten.</dd>
+      </dl>
+      <ul class="marken"><li>Vanilla JS</li><li>ohne Abhängigkeiten</li><li>Offline-first</li></ul>
+      <p class="mehr"><a href="demo/cafe-kassa.html">Demo selbst ausprobieren</a></p>
+    </div>
+  </article>
+  <article class="gross">
+    <div class="bild">
       <figure style="margin:0">
         <a href="img/pipeline-cockpit.jpg"><img src="img/pipeline-cockpit.jpg" alt="Pipeline-Cockpit: Marktampel Gate-0 auf Rot und gerankte Kandidatenliste mit Trigger, Abstand und Status" loading="lazy" width="1250" height="746"></a>
         <figcaption>Pipeline-Cockpit vom August 2026, Ausschnitt. Positionen und Depotwerte sind entfernt.</figcaption>
@@ -449,22 +465,6 @@
       </dl>
       <ul class="marken"><li>Python</li><li>yfinance / Finnhub</li><li>Backtesting</li><li>Governance</li></ul>
       <p class="mehr"><a href="https://github.com/guenter-kohlhofer/ai-trading-workbench" rel="noopener">Repository auf GitHub ansehen</a></p>
-    </div>
-  </article>
-  <article class="gross">
-    <div class="bild">
-      <a class="schmal" href="demo/cafe-kassa.html"><img src="img/cafe-kassa-detail.jpg" alt="Ausschnitt der Café-Kassa: Körberl mit vier Posten, zu zahlender Betrag und Zahlenfeld" loading="lazy" width="380" height="614"></a>
-    </div>
-    <div class="inhalt">
-      <h3>Café-Kassa</h3>
-      <p class="art">HTML und JavaScript in einer Datei, läuft offline</p>
-      <dl class="karte">
-        <dt>Ausgangslage</dt><dd>In einem Café in Graz wurde mit Papier und Excel abgerechnet.</dd>
-        <dt>Lösung</dt><dd>Ein schlankes, auf das Café zugeschnittenes Kassensystem. Es läuft im Browser und damit auf verschiedenen Geräten, etwa einem Surface-Tablet oder einem Kassendisplay, ohne Installation und ohne Internet. Mit Schichtjournal, Kassasturz, Archiv und Datensicherung. Der Excel-Export passt zu den bestehenden Arbeitsmappen.</dd>
-        <dt>Ergebnis</dt><dd class="geprueft">Im echten Einsatz im Café. Beim Nachbauen der Logik wurden vier Fehler in den bisherigen Tabellen entdeckt. Keine Installation, keine laufenden Kosten.</dd>
-      </dl>
-      <ul class="marken"><li>Vanilla JS</li><li>ohne Abhängigkeiten</li><li>Offline-first</li></ul>
-      <p class="mehr"><a href="demo/cafe-kassa.html">Demo selbst ausprobieren</a></p>
     </div>
   </article>
 
@@ -501,45 +501,6 @@
       <p class="art">Web-App, HTML und JavaScript</p>
       <p>Wenn zwei Personen dasselbe Auto fahren, ist schnell unklar, wer wie viele Kilometer gefahren ist und welchen Anteil an Sprit und Abnutzung trägt. Das Fahrtenbuch trennt die Fahrten nach Person und teilt die Kosten nachvollziehbar auf.</p>
       <ul class="marken"><li>Web-App</li><li>Kostenaufteilung</li></ul>
-    </article>
-  </div>
-</section>
-
-<section class="abschnitt wrap" id="trading">
-  <div class="kopf">
-    <h2>Das Trading-System im Detail</h2>
-    <p>Ein regelbasiertes System für Swing-Trading, das seit Monaten täglich läuft. Die AI Trading Workbench oben ist der veröffentlichte Kern davon. Keine Anlageberatung.</p>
-  </div>
-  <ol class="kette" aria-label="Tägliche Aufrufkette">
-    <li>Lagebild</li><li>Einstiegs-Check</li><li>Risiko-Check</li><li>Stop-Vorschläge</li><li>Trailing-Wächter</li><li>Nachrichten-Scan</li><li>Wochenschluss</li><li class="pruef">Prüfung aller Statusdateien</li>
-  </ol>
-  <div class="liste">
-    <article class="eintrag">
-      <h3>Tägliche Aufrufkette</h3>
-      <p class="art">Rund 50 Python-Skripte</p>
-      <p>Lagebild, Einstiegs-Check, Risiko-Check, Stop-Vorschläge, Trailing-Wächter, Nachrichten-Scan und Wochenschluss laufen in fester Reihenfolge. Das Lagebild prüft am Ende Alter, tote Verweise und Widersprüche aller Statusdateien. Grundsatz: lieber keine Zahl als eine veraltete.</p>
-      <p>Den Anfang macht ein Watchlist-Scanner: Er rechnet jeden Abend nach US-Börsenschluss alle beobachteten Aktien durch, mit Trend, Relativer Stärke, Volumen und Sektor-Heatmap über 11 Sektoren. Der Lauf dauert rund 34 Sekunden, die Werte weichen von einer professionellen Datenquelle nur um 0,1 bis 0,4 % ab.</p>
-      <ul class="marken"><li>Automatisierung</li><li>Datenqualität</li><li>Fehlerlogik</li></ul>
-    </article>
-    <article class="eintrag">
-      <h3>Geplante KI-Aufgaben</h3>
-      <p class="art">Claude, zeitgesteuert</p>
-      <p>Wiederkehrende Abläufe ohne Zutun: Pre-Trade-Prüfung gegen impulsive Käufe, Nachrichten-Scan vor dem Handel, Kontrollen nach Zinsentscheiden und Wirtschaftsdaten, Wochenmemo, Handelsjournal und eine wöchentliche Sicherung des KI-Gedächtnisses in die Cloud.</p>
-      <ul class="marken"><li>Scheduling</li><li>Prozessdisziplin</li></ul>
-    </article>
-    <article class="eintrag">
-      <h3>Studien statt Bauchgefühl</h3>
-      <p class="art">Walk-Forward, Bootstrap, Gegenproben</p>
-      <p>Jede neue Regel muss sich in einer eigenen Studie beweisen, inklusive eines bewussten Widerlegungsversuchs. Beispiele: optimale Haltedauer, Alter der Kursdaten, Kapitalumschlag, Kosten und Steuern aus den echten Abrechnungen, Token-Verbrauch der KI.</p>
-      <p>Beispiel: Ein Backtest über 156 Aktien und vier Jahre mit 1.521 simulierten Trades zeigte, dass nicht die strengen Regeln, sondern die zu kleine Beobachtungsliste die Signale bremste. Drei Filter ohne messbaren Nutzen wurden gestrichen. Grenzen der Studie, etwa kein Bärenmarkt im Zeitraum, sind offen dokumentiert.</p>
-      <ul class="marken"><li>Statistik</li><li>Reproduzierbarkeit</li><li>PowerShell</li></ul>
-    </article>
-    <article class="eintrag">
-      <h3>Ein gemeinsamer Datenstand für mehrere KI-Umgebungen</h3>
-      <p class="art">Claude Cowork, Claude Code, geplante Cloud-Aufgaben</p>
-      <p>Problem: Ergebnisse standen nur im jeweiligen Chat. Andere Umgebungen arbeiteten mit veralteten Daten, ein Bericht gab Werte als aktuell aus, die bis zu vier Tage alt waren.</p>
-      <p>Lösung: eine zentrale Übergabedatei, die jede Sitzung zuerst liest und in die alle Seiten schreiben, eine feste Lesereihenfolge der Quelldateien und eine Frische-Regel. Ist der Datenstand veraltet, geben geplante Aufgaben keine Empfehlung mehr ab, sondern melden den Ausfall. Die Aufgabenplanung wurde dabei von 15 auf 7 Aufgaben vereinfacht.</p>
-      <ul class="marken"><li>Single Source of Truth</li><li>Ausfallsicherheit</li><li>KI-Orchestrierung</li></ul>
     </article>
   </div>
 </section>
@@ -650,6 +611,45 @@
       <p>Ein Konverter formatiert Beiträge von X für Facebook um und ein Archiv-Skill sichert Quellen dauerhaft als Beleg.</p>
       <ul class="marken"><li>Automatisierung</li><li>Content-Workflow</li></ul>
       <p class="mehr"><a href="https://x.com/Trading_RadarAT" rel="noopener">@Trading_RadarAT auf X</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="abschnitt wrap" id="trading">
+  <div class="kopf">
+    <h2>Das Trading-System im Detail</h2>
+    <p>Ein regelbasiertes System für Swing-Trading, das seit Monaten täglich läuft. Die AI Trading Workbench oben ist der veröffentlichte Kern davon. Keine Anlageberatung.</p>
+  </div>
+  <ol class="kette" aria-label="Tägliche Aufrufkette">
+    <li>Lagebild</li><li>Einstiegs-Check</li><li>Risiko-Check</li><li>Stop-Vorschläge</li><li>Trailing-Wächter</li><li>Nachrichten-Scan</li><li>Wochenschluss</li><li class="pruef">Prüfung aller Statusdateien</li>
+  </ol>
+  <div class="liste">
+    <article class="eintrag">
+      <h3>Tägliche Aufrufkette</h3>
+      <p class="art">Rund 50 Python-Skripte</p>
+      <p>Lagebild, Einstiegs-Check, Risiko-Check, Stop-Vorschläge, Trailing-Wächter, Nachrichten-Scan und Wochenschluss laufen in fester Reihenfolge. Das Lagebild prüft am Ende Alter, tote Verweise und Widersprüche aller Statusdateien. Grundsatz: lieber keine Zahl als eine veraltete.</p>
+      <p>Den Anfang macht ein Watchlist-Scanner: Er rechnet jeden Abend nach US-Börsenschluss alle beobachteten Aktien durch, mit Trend, Relativer Stärke, Volumen und Sektor-Heatmap über 11 Sektoren. Der Lauf dauert rund 34 Sekunden, die Werte weichen von einer professionellen Datenquelle nur um 0,1 bis 0,4 % ab.</p>
+      <ul class="marken"><li>Automatisierung</li><li>Datenqualität</li><li>Fehlerlogik</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>Geplante KI-Aufgaben</h3>
+      <p class="art">Claude, zeitgesteuert</p>
+      <p>Wiederkehrende Abläufe ohne Zutun: Pre-Trade-Prüfung gegen impulsive Käufe, Nachrichten-Scan vor dem Handel, Kontrollen nach Zinsentscheiden und Wirtschaftsdaten, Wochenmemo, Handelsjournal und eine wöchentliche Sicherung des KI-Gedächtnisses in die Cloud.</p>
+      <ul class="marken"><li>Scheduling</li><li>Prozessdisziplin</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>Studien statt Bauchgefühl</h3>
+      <p class="art">Walk-Forward, Bootstrap, Gegenproben</p>
+      <p>Jede neue Regel muss sich in einer eigenen Studie beweisen, inklusive eines bewussten Widerlegungsversuchs. Beispiele: optimale Haltedauer, Alter der Kursdaten, Kapitalumschlag, Kosten und Steuern aus den echten Abrechnungen, Token-Verbrauch der KI.</p>
+      <p>Beispiel: Ein Backtest über 156 Aktien und vier Jahre mit 1.521 simulierten Trades zeigte, dass nicht die strengen Regeln, sondern die zu kleine Beobachtungsliste die Signale bremste. Drei Filter ohne messbaren Nutzen wurden gestrichen. Grenzen der Studie, etwa kein Bärenmarkt im Zeitraum, sind offen dokumentiert.</p>
+      <ul class="marken"><li>Statistik</li><li>Reproduzierbarkeit</li><li>PowerShell</li></ul>
+    </article>
+    <article class="eintrag">
+      <h3>Ein gemeinsamer Datenstand für mehrere KI-Umgebungen</h3>
+      <p class="art">Claude Cowork, Claude Code, geplante Cloud-Aufgaben</p>
+      <p>Problem: Ergebnisse standen nur im jeweiligen Chat. Andere Umgebungen arbeiteten mit veralteten Daten, ein Bericht gab Werte als aktuell aus, die bis zu vier Tage alt waren.</p>
+      <p>Lösung: eine zentrale Übergabedatei, die jede Sitzung zuerst liest und in die alle Seiten schreiben, eine feste Lesereihenfolge der Quelldateien und eine Frische-Regel. Ist der Datenstand veraltet, geben geplante Aufgaben keine Empfehlung mehr ab, sondern melden den Ausfall. Die Aufgabenplanung wurde dabei von 15 auf 7 Aufgaben vereinfacht.</p>
+      <ul class="marken"><li>Single Source of Truth</li><li>Ausfallsicherheit</li><li>KI-Orchestrierung</li></ul>
     </article>
   </div>
 </section>
