@@ -11,11 +11,11 @@
 | Bereich | Beispiele |
 |---|---|
 | Sieben Projekte zum Einstieg | Willhaben-Inserate aus Handyfotos mit [inserat-mcp](https://github.com/guenter-kohlhofer/inserat-mcp), lokale KI-Box für Kleinbetriebe, [IT-Anfragen mit Power Automate](https://github.com/guenter-kohlhofer/m365-it-anfragen) (Microsoft-365-Fallstudie, Entwurf), [KI im Betrieb einführen](ki-im-betrieb/) (Richtlinie, Schulung, Rollout), [Aktien-Kompass](https://github.com/guenter-kohlhofer/Aktien-Kompass) (mit Demo), [AI Trading Workbench](https://github.com/guenter-kohlhofer/ai-trading-workbench), Café-Kassa (mit Demo) |
-| Praxis & Automatisierung | Ordnung in Cloud und Laptop, digitalisierte Gesundheitsakte (ohne Daten), Fahrtenbuch für ein geteiltes Auto |
-| Trading-System im Detail | Tägliche Aufrufkette mit rund 50 Python-Skripten, geplante KI-Aufgaben, Studien mit Gegenproben |
-| KI-Skills | Homepage-Pipeline auf GitHub Pages, drei Skills für den Trading-Alltag, Instagram-Export, Projektsicherung, Artikel-Archiv |
+| Praxis & Automatisierung | Dateien ordnen und ausmisten, Befunde und Belege digitalisiert (ohne Daten), Fahrtenbuch mit Kostenaufteilung |
+| KI-Skills | Homepage-Pipeline auf GitHub Pages, drei Skills für den Trading-Alltag, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
 | Social Media | Beitrag mit großer Reichweite, Trading Radar Austria: Design-System, Faktenchecks |
+| Trading-System im Detail | Tägliche Aufrufkette mit rund 50 Python-Skripten, geplante KI-Aufgaben, Studien mit Gegenproben |
 | Webseiten | Geli's Holzwerkstatt, PC-Lernseite, GLUT1-Kompass (Recherche-Website) |
 | Werdegang & Kontakt | Kurz-Lebenslauf, Werkzeuge, Kontakt per E-Mail |
 
