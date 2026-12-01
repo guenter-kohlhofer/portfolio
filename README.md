@@ -11,7 +11,7 @@
 | Bereich | Beispiele |
 |---|---|
 | **KI im Unternehmen** | Lokale KI-Box für Kleinbetriebe, [IT-Anfragen mit Power Automate](https://github.com/guenter-kohlhofer/m365-it-anfragen) (Microsoft-365-Fallstudie, Entwurf), [KI im Betrieb einführen](ki-im-betrieb/) (Richtlinie, Schulung, Rollout), Willhaben-Inserate aus Handyfotos mit [inserat-mcp](https://github.com/guenter-kohlhofer/inserat-mcp), Café-Kassa (mit Demo) |
-| Das setze ich für Ihr Unternehmen um | Sechs Anwendungen auf Anfrage, jeweils mit dem gebauten Projekt, auf dem sie aufbauen |
+| Was ich in Ihrem Unternehmen umsetzen kann | Sechs Einsatzbeispiele, jeweils mit dem gebauten Projekt, auf dem sie aufbauen |
 | KI-Skills | Homepage-Pipeline auf GitHub Pages, Projektsicherung, Artikel-Archiv |
 | Konzepte & Analysen | Arbeitsmarkt IT & KI Steiermark, M365 & KI-Governance, Website-Sicherheitscheck |
 | Social Media | Beitrag mit großer Reichweite, Trading Radar Austria: Design-System, Faktenchecks |
