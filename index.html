@@ -246,7 +246,7 @@
 
 <section class="abschnitt wrap" id="projekte">
   <div class="kopf">
-    <h2>Sechs Projekte zum Einstieg</h2>
+    <h2>Sieben Projekte zum Einstieg</h2>
     <p>Wer nur ein paar Minuten Zeit hat, sieht hier am schnellsten, wie ich arbeite.</p>
   </div>
   <article class="gross">
@@ -311,6 +311,59 @@
       </dl>
       <ul class="marken"><li>n8n</li><li>Docker</li><li>Ollama / lokale LLMs</li><li>Human in the Loop</li><li>Datenschutz</li></ul>
       <p class="mehr"><a href="https://github.com/guenter-kohlhofer/KI-Box-n8n-" rel="noopener">Repository auf GitHub ansehen</a></p>
+    </div>
+  </article>
+  <article class="gross">
+    <div class="bild">
+      <svg viewBox="0 0 460 300" role="img" aria-label="Schema: Eine IT-Anfrage kommt über ein Formular. Eine KI macht einen Vorschlag als JSON. Feste Regeln prüfen ihn. Danach landet die Anfrage in einer SharePoint-Liste, Käufe und Admin-Rechte gehen zur Freigabe in Teams.">
+        <g font-family="Plex,Segoe UI,Arial,sans-serif" font-size="13" fill="#e7eef4">
+          <!-- Formular -->
+          <rect x="24" y="66" width="76" height="110" rx="3" fill="#fff" stroke="#5b7690"/>
+          <path d="M36 82h44M36 104h52M36 126h40M36 148h48" stroke="#13212e" stroke-width="2"/>
+          <path d="M36 112h52M36 134h52M36 156h52" stroke="#b9c6cc" stroke-width="1"/>
+          <text x="62" y="226" text-anchor="middle" font-weight="600">Formular</text>
+          <text x="62" y="244" text-anchor="middle" fill="#a3b3c1">Forms</text>
+          <path d="M108 121h20m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
+          <!-- KI-Vorschlag -->
+          <rect x="136" y="80" width="78" height="82" rx="4" fill="#1a3045" stroke="#8fc3f2" stroke-width="1.5"/>
+          <text x="175" y="117" text-anchor="middle" font-weight="600" font-size="20">KI</text>
+          <text x="175" y="142" text-anchor="middle" font-size="12" fill="#a3b3c1">{ JSON }</text>
+          <text x="175" y="226" text-anchor="middle" font-weight="600">Vorschlag</text>
+          <text x="175" y="244" text-anchor="middle" fill="#a3b3c1">Prompt</text>
+          <path d="M222 121h20m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
+          <!-- Leitplanken -->
+          <rect x="250" y="72" width="80" height="98" rx="4" fill="none" stroke="#f2b705" stroke-width="2.5"/>
+          <g fill="none" stroke-width="2.5">
+            <path d="M262 94l5 5 9-11" stroke="#3fa66b"/><path d="M284 94h34" stroke="#e7eef4" stroke-width="2"/>
+            <path d="M262 120l5 5 9-11" stroke="#3fa66b"/><path d="M284 120h28" stroke="#e7eef4" stroke-width="2"/>
+            <path d="M262 146l5 5 9-11" stroke="#3fa66b"/><path d="M284 146h32" stroke="#e7eef4" stroke-width="2"/>
+          </g>
+          <text x="290" y="226" text-anchor="middle" font-weight="600">Regeln</text>
+          <text x="290" y="244" text-anchor="middle" fill="#a3b3c1">prüfen</text>
+          <path d="M338 121h20m-8-7 8 7-8 7" fill="none" stroke="#8fc3f2" stroke-width="2.5"/>
+          <!-- SharePoint-Liste und Freigabe -->
+          <rect x="366" y="58" width="76" height="66" rx="3" fill="#fff" stroke="#5b7690"/>
+          <path d="M366 76h76M366 92h76M366 108h76" stroke="#b9c6cc" stroke-width="1"/>
+          <path d="M374 68h40M374 84h52M374 100h46M374 116h34" stroke="#13212e" stroke-width="2"/>
+          <rect x="366" y="138" width="76" height="40" rx="4" fill="#1a3045" stroke="#8fc3f2" stroke-width="1.5"/>
+          <path d="M380 158l5 5 9-11" fill="none" stroke="#3fa66b" stroke-width="2.5"/>
+          <path d="M414 150l12 14M426 150l-12 14" fill="none" stroke="#d9534f" stroke-width="2.5"/>
+          <text x="404" y="226" text-anchor="middle" font-weight="600">SharePoint</text>
+          <text x="404" y="244" text-anchor="middle" fill="#a3b3c1">Freigabe in Teams</text>
+          <text x="230" y="282" text-anchor="middle" fill="#a3b3c1">Die KI schlägt vor, feste Regeln setzen die Grenzen.</text>
+        </g>
+      </svg>
+    </div>
+    <div class="inhalt">
+      <h3>IT-Anfragen mit Power Automate</h3>
+      <p class="art">Öffentliches Repository: Microsoft-365-Fallstudie mit Forms, Power Automate, SharePoint und Teams-Genehmigungen</p>
+      <dl class="karte">
+        <dt>Ausgangslage</dt><dd>In vielen Betrieben kommen IT-Anfragen per Zuruf oder Mail. Niemand sieht, was offen ist, und neue Geräte oder Admin-Rechte werden ohne Freigabe der Abteilungsleitung erledigt.</dd>
+        <dt>Lösung</dt><dd>Mitarbeitende melden sich über ein Formular. Ein KI-Prompt in Power Automate ordnet die Anfrage ein und fasst sie zusammen. Feste Regeln prüfen den Vorschlag: Die KI darf eine Genehmigung nie abschalten und keine Dringlichkeit senken, im Zweifel prüft ein Mensch. Die Anfrage landet in einer SharePoint-Liste, Käufe und Admin-Rechte gehen zur Freigabe in Teams. Fällt die KI aus, laufen Schlagwort-Regeln weiter.</dd>
+        <dt>Ergebnis</dt><dd>Flow-Entwurf, Prompt, SharePoint-Skript und Testplan sind fertig. Die Regeln sind mit 24 automatischen Tests abgesichert, auch gegen absichtlich falsche KI-Antworten. Ehrlicher Stand: Der Flow ist noch nicht in einem echten Microsoft-365-Tenant gelaufen. Der Aufbau in einer Testumgebung folgt, danach kommen Screenshots und die gemessene Trefferquote dazu.</dd>
+      </dl>
+      <ul class="marken"><li>Power Automate</li><li>Microsoft 365</li><li>SharePoint</li><li>Teams-Genehmigungen</li><li>pytest</li></ul>
+      <p class="mehr"><a href="https://github.com/guenter-kohlhofer/m365-it-anfragen" rel="noopener">Repository auf GitHub ansehen</a></p>
     </div>
   </article>
   <article class="gross">
