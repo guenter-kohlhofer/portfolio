@@ -378,7 +378,7 @@
       <li><h4>Bauen lassen und prüfen</h4><p>Code entsteht mit Claude, ich teste mit echten Daten und lasse nachbessern.</p></li>
       <li><h4>Übergeben und dokumentieren</h4><p>Anleitung, Versionsstand und Grenzen schriftlich, damit es auch ohne mich läuft.</p></li>
     </ol>
-    <p class="grundsatz"><span>Grundsatz in allen Projekten</span>Zahlen rechnet der Code, nicht das Sprachmodell. Die KI analysiert und dokumentiert, entschieden wird vom Menschen.</p>
+    <p class="grundsatz"><span>Grundsatz in allen Projekten</span>Zahlen rechnet der Code, nicht das Sprachmodell. Die KI analysiert und dokumentiert, entschieden wird vom Menschen. Firmendaten nur in freigegebenen Werkzeugen.</p>
   </div>
 </section>
 
@@ -568,6 +568,7 @@
         <dt>Ausgangslage</dt><dd>Gebrauchte Ware zu inserieren heißt: jedes Foto zuschneiden, jeden Text einzeln schreiben.</dd>
         <dt>Lösung</dt><dd>Man fotografiert ein Produkt mit dem Handy und lädt die Bilder hoch. Sie werden automatisch gedreht, begradigt, einheitlich im Format 4:3 zugeschnitten und farblich korrigiert. Fremde Etiketten und Seriennummern werden wegretuschiert. Ein eigener MCP-Server schreibt die Inserate für willhaben, Shpock, eBay, Facebook Marketplace und Vinted, prüft sie auf typische Fehler wie Telefonnummer im Text oder unzulässigen Gewährleistungsausschluss und vergleicht Entwürfe. Die Regeln stecken in getestetem Python-Code, nicht im Prompt. Für eigene Verkäufe genügt vom Handy ein Foto mit dem Wort „Willhaben Inserat“: Claude füllt das Formular im eingeloggten Browser am Laptop aus und lädt die Bilder hoch, veröffentlicht wird erst nach einer Freigabe per Tipp am Handy.</dd>
         <dt>Ergebnis</dt><dd class="geprueft">Fertige Anzeigentexte mit Preisempfehlung, gebündelt als Paket mit einem Ordner je Produkt, zum Weiterschicken per WhatsApp. Bilder einheitlich höchstens 1600 × 1200 Pixel und unter 700 KB, mit Kontaktbogen zur Kontrolle. Ein Produkt, fünf Plattformen, Prüfung mit Punkten von 0 bis 100, abgesichert durch 15 automatische Tests. Einmal als Skill beschrieben, danach für jedes neue Produkt mit einem Satz wiederholbar.</dd>
+        <dt>Im Betrieb</dt><dd>Im Unternehmen würde ich den Ablauf mit freigegebenen Werkzeugen wie Microsoft 365 Copilot oder Power Automate nachbauen, etwa für Inventar- oder Gerätedokumentation. Standortdaten werden aus den Fotos entfernt, gespeichert wird erst nach Freigabe durch einen Menschen.</dd>
       </dl>
       <ul class="marken"><li>Pillow / NumPy</li><li>MCP</li><li>pytest</li><li>E-Commerce</li></ul>
       <p class="mehr"><a href="https://github.com/guenter-kohlhofer/inserat-mcp" rel="noopener">MCP-Server auf GitHub ansehen</a></p>
@@ -812,6 +813,7 @@
       <h3>Befunde und Belege digitalisiert</h3>
       <p class="art">Dokumentenerfassung und Auswertung, hier ohne Daten</p>
       <p>Belege und Befunde aus mehr als einem Jahrzehnt eingescannt, geordnet und ausgewertet: Ausgaben und Rückerstattungen über alle Jahre berechnet, daraus Übersichten für Ärzte und Behörden erstellt.</p>
+      <p><b>Im Betrieb:</b> Gesundheitsdaten sind nach DSGVO besonders geschützt. Patientendaten gehören nie in ein öffentliches KI-Werkzeug, sondern nur in freigegebene Systeme mit Rollen, Rechten und einem Protokoll, wer was gesehen hat. Mitnehmen würde ich die Arbeitsweise: sauber strukturieren, Quellen nachvollziehbar halten, Ergebnisse von einem Menschen prüfen lassen.</p>
       <ul class="marken"><li>Scannen und Ablage</li><li>Tabellen</li><li>Zielgruppengerechte Texte</li></ul>
     </article>
     <article class="eintrag">
